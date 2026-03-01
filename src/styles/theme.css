@@ -1,0 +1,30 @@
+:root {
+  --page-bg: 232 30% 97%;
+  --surface: 0 0% 100%;
+  --surface-muted: 230 25% 96%;
+  --surface-frosted: 0 0% 100% / 0.58;
+  --border: 235 14% 88%;
+  --border-strong: 235 13% 82%;
+  --text-primary: 226 24% 15%;
+  --text-secondary: 230 12% 36%;
+  --text-muted: 232 11% 50%;
+  --accent: 151 56% 38%;
+  --accent-soft: 148 38% 92%;
+  --shadow: 230 20% 16% / 0.08;
+  /* TODO(FIGMA): Replace with exact design tokens from inspected frame. */
+}
+
+[data-theme="dark"] {
+  --page-bg: 228 20% 10%;
+  --surface: 228 18% 13%;
+  --surface-muted: 228 17% 16%;
+  --surface-frosted: 228 22% 14% / 0.62;
+  --border: 228 11% 28%;
+  --border-strong: 228 11% 36%;
+  --text-primary: 220 30% 94%;
+  --text-secondary: 222 16% 76%;
+  --text-muted: 224 11% 61%;
+  --accent: 148 58% 48%;
+  --accent-soft: 148 24% 23%;
+  --shadow: 222 50% 2% / 0.4;
+}
